@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starry Links | Tentang Kami</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root { --primary-blue: #ADD8E6; --dark-blue: #4682B4; --soft-bg: #F0F8FF; --white: #ffffff; }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        body { background-color: var(--soft-bg); color: #333; }
+
+        header {
+            background-color: var(--white); padding: 15px 10%; display: flex; justify-content: space-between;
+            align-items: center; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        .logo-container { display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: 1.5rem; color: var(--dark-blue); }
+        .logo-placeholder { width: 40px; height: 40px; background-color: var(--primary-blue); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; }
+        nav ul { display: flex; gap: 30px; }
+        nav a { font-weight: 500; color: #333; text-decoration: none; }
+        nav a:hover, nav a.active { color: var(--dark-blue); }
+
+        .container { padding: 60px 10%; text-align: center; max-width: 900px; margin: 0 auto; }
+        h1 { color: var(--dark-blue); font-size: 2.5rem; margin-bottom: 15px; }
+        p { color: #666; margin-bottom: 40px; }
+
+        .founders-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; }
+        .founder-card { background: var(--white); padding: 40px 20px; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); border: 1px solid var(--primary-blue); }
+        .founder-card h3 { color: var(--dark-blue); margin-bottom: 5px; }
+        .role { color: #888; font-size: 0.9rem; margin-bottom: 15px; }
+        .contact-info { font-size: 0.9rem; color: #555; background: var(--soft-bg); padding: 10px; border-radius: 8px; display: inline-block; }
+
+        footer { background-color: var(--dark-blue); color: white; text-align: center; padding: 20px; margin-top: 50px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <div class="logo-placeholder">★</div>
+            <span>Starry Links</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">Tentang Kami</a></li>
+                <li><a href="contact.html">Kontak</a></li>
+                <li><a href="address.html">Alamat</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h1>Tentang Kami</h1>
+        <p>Starry Links lahir dari kecintaan pada keindahan alam semesta. Kami menghadirkan koleksi keychain unik bertemakan planet-planet di tata surya dengan desain premium.</p>
+
+        <h2 style="margin-top: 50px; margin-bottom: 30px; color: var(--dark-blue);">Pendiri</h2>
+        
+        <div class="founders-grid">
+            <div class="founder-card">
+                <h3>Galadriel Rhona</h3>
+                <p class="role">Pendanaan & Desain Utama</p>
+                <div class="contact-info">📱 +62 882-1849-2544</div>
+            </div>
+
+            <div class="founder-card">
+                <h3>Jonathan Sandra</h3>
+                <p class="role">Pemasaran & Komunikasi</p>
+                <div class="contact-info">📱 +62 895-3749-11599</div>
+            </div>
+
+            <div class="founder-card">
+                <h3>Kristopher Julian</h3>
+                <p class="role">Operasional & Produksi</p>
+                <div class="contact-info">📱 +62 859-3349-05220</div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Starry Links. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

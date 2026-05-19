@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starry Links | Home</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-blue: #ADD8E6;
+            --dark-blue: #4682B4;
+            --soft-bg: #F0F8FF;
+            --white: #ffffff;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        body { background-color: var(--soft-bg); color: #333; }
+
+        /* Header */
+        header {
+            background-color: var(--white);
+            padding: 15px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .logo-container { display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: 1.5rem; color: var(--dark-blue); }
+        .logo-placeholder { width: 40px; height: 40px; background-color: var(--primary-blue); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; }
+
+        nav ul { display: flex; gap: 30px; }
+        nav a { font-weight: 500; color: #333; text-decoration: none; }
+        nav a:hover, nav a.active { color: var(--dark-blue); }
+
+        /* Hero */
+        .hero { text-align: center; padding: 60px 20px; background: linear-gradient(135deg, #ffffff 0%, #e6f7ff 100%); }
+        .hero h1 { font-size: 2.5rem; color: var(--dark-blue); margin-bottom: 15px; }
+        .hero p { color: #666; max-width: 600px; margin: 0 auto; }
+
+        /* Catalog */
+        .section-title { text-align: center; margin: 50px 0 30px; color: var(--dark-blue); }
+        .catalog { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 25px; padding: 20px 10%; }
+
+        .product-card {
+            background: var(--white); border-radius: 15px; overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05); transition: transform 0.3s;
+            text-decoration: none; color: inherit; display: block;
+        }
+        .product-card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(70, 130, 180, 0.2); }
+        
+        .card-image { height: 180px; background-color: #f9f9f9; display: flex; align-items: center; justify-content: center; font-size: 3rem; }
+        .card-content { padding: 20px; text-align: center; }
+        .card-content h3 { color: var(--dark-blue); margin-bottom: 5px; }
+        .subtitle { font-size: 0.85rem; color: #888; margin-bottom: 10px; }
+        .price-tag { font-weight: 600; color: #FF8C00; font-size: 1.1rem; display: block; margin-bottom: 15px; }
+        
+        .btn-buy {
+            background-color: var(--primary-blue); color: white;
+            padding: 8px 20px; border-radius: 20px; font-weight: 600;
+            display: inline-block;
+        }
+
+        footer { background-color: var(--dark-blue); color: white; text-align: center; padding: 20px; margin-top: 50px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <div class="logo-placeholder">★</div>
+            <span>Starry Links</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">Tentang Kami</a></li>
+                <li><a href="contact.html">Kontak</a></li>
+                <li><a href="address.html">Alamat</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Koleksi Keychain Luar Angkasa</h1>
+        <p>Temukan pesona alam semesta dengan genggaman Anda. Koleksi eksklusif 8 Planet dengan desain premium.</p>
+    </section>
+
+    <h2 class="section-title">Katalog Produk</h2>
+    <div class="catalog">
+        <a href="https://ibb.co.com/NggH3k1p" target="_blank" class="product-card">
+            <div class="card-image">🌕</div>
+            <div class="card-content">
+                <h3>Venus</h3>
+                <p class="subtitle">Beauty of the Golden Sky</p>
+                <span class="price-tag">Rp 20.000</span>
+                <span class="btn-buy">Lihat Detail</span>
+            </div>
+        </a>
+
+        <a href="https://ibb.co.com/HDhdqkD6" target="_blank" class="product-card">
+            <div class="card-image">🔥</div>
+            <div class="card-content">
+                <h3>Mercury</h3>
+                <p class="subtitle">Messenger of Fire & Stone</p>
+                <span class="price-tag">Rp 20.000</span>
+                <span class="btn-buy">Lihat Detail</span>
+            </div>
+        </a>
+
+        <a href="https://ibb.co.com/STCFN4v" target="_blank" class="product-card">
+            <div class="card-image">🌍</div>
+            <div class="card-content">
+                <h3>Earth</h3>
+                <p class="subtitle">Cradle of Life</p>
+                <span class="price-tag">Rp 20.000</span>
+                <span class="btn-buy">Lihat Detail</span>
+            </div>
+        </a>
+
+        <a href="https://ibb.co.com/5h0WhH3F" target="_blank" class="product-card">
+            <div class="card-image">🔴</div>
+            <div class="card-content">
+                <h3>Mars</h3>
+                <p class="subtitle">Red Wanderer</p>
+                <span class="price-tag">Rp 20.000</span>
+                <span class="btn-buy">Lihat Detail</span>
+            </div>
+        </a>
+
+        <a href="https://ibb.co.com/Cp44BmBz" target="_blank" class="product-card">
+            <div class="card-image">🪐</div>
+            <div class="card-content">
+                <h3>Jupiter</h3>
+                <p class="subtitle">King of the Storms</p>
+                <span class="price-tag">Rp 20.000</span>
+                <span class="btn-buy">Lihat Detail</span>
+            </div>
+        </a>
+
+        <a href="https://ibb.co.com/G44KPNTQ" target="_blank" class="product-card">
+            <div class="card-image">🟡</div>
+            <div class="card-content">
+                <h3>Saturn</h3>
+                <p class="subtitle">Ring Bearer of Gold</p>
+                <span class="price-tag">Rp 20.000</span>
+                <span class="btn-buy">Lihat Detail</span>
+            </div>
+        </a>
+
+        <a href="https://ibb.co.com/LD7Rks6R" target="_blank" class="product-card">
+            <div class="card-image">🧊</div>
+            <div class="card-content">
+                <h3>Uranus</h3>
+                <p class="subtitle">Icy Blue Giant</p>
+                <span class="price-tag">Rp 20.000</span>
+                <span class="btn-buy">Lihat Detail</span>
+            </div>
+        </a>
+
+        <a href="https://ibb.co.com/LD2hcF4W" target="_blank" class="product-card">
+            <div class="card-image">🌊</div>
+            <div class="card-content">
+                <h3>Neptune</h3>
+                <p class="subtitle">Triton's Deep Realm</p>
+                <span class="price-tag">Rp 20.000</span>
+                <span class="btn-buy">Lihat Detail</span>
+            </div>
+        </a>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Starry Links. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
